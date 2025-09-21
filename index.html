@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Hannah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fireworks canvas -->
+  <canvas id="fireworks"></canvas>
+
+  <!-- Clickable gift box -->
+  <div id="gift-box">
+    <div class="box">🎁</div>
+    <p class="click-text">Click me to open the surprise!</p>
+  </div>
+
+  <!-- Hidden surprise content -->
+  <div id="surprise" class="hidden">
+    <div class="birthday-container">
+      <h1>🎉 Happy Birthday Hannah 🎉</h1>
+
+      <!-- Rotating 3D photo carousel -->
+      <div class="carousel">
+        <img src="image.jpg" alt="photo1">
+        <img src="image2.jpg" alt="photo2">
+        <img src="image3.jpg" alt="photo3">
+        <img src="image4.jpg" alt="photo4">
+        <img src="image5.jpg" alt="photo5">
+      </div>
+
+      <!-- Video in round shape -->
+      <div class="video-box">
+        <video id="birthday-video" src="video.mp4" loop autoplay muted playsinline></video>
+      </div>
+    </div>
+
+    <audio id="music" src="music.m4a" loop></audio>
+
+    <!-- Floating decorations -->
+    <div id="decorations"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
